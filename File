@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CashUp - Earn Money Easily</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0; padding: 0;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      padding: 20px;
+      color: white;
+      text-align: center;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .hero {
+      background: #2196F3;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero button {
+      background: #4CAF50;
+      border: none;
+      padding: 15px 30px;
+      color: white;
+      font-size: 1.1em;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 20px;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #4CAF50;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+    }
+    .feature {
+      background: white;
+      flex: 1 1 250px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+      text-align: center;
+    }
+    .feature h3 {
+      color: #2196F3;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+      font-size: 0.9em;
+    }
+    @media(max-width: 600px) {
+      .features {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>CashUp</header>
+
+<div class="hero">
+  <h1>Earn Money Easily with CashUp</h1>
+  <p>Your trusted platform for online income opportunities</p>
+  <button>Get Started</button>
+</div>
+
+<section>
+  <h2>Features</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Trusted Platform</h3>
+      <p>Reliable and secure environment for your earning.</p>
+    </div>
+    <div class="feature">
+      <h3>Easy Tasks</h3>
+      <p>Complete simple tasks and start earning instantly.</p>
+    </div>
+    <div class="feature">
+      <h3>Fast Payment</h3>
+      <p>Quick and hassle-free payment methods.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 CashUp. All rights reserved.
+</footer>
+
+</body>
+</html>
